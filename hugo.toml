@@ -18,6 +18,7 @@ ShowReadingTime = true
 ShowShareButtons = true
 ShowCodeCopyButtons = true
 DisableSpecial1stPost = true
+ShowFullTextinRSS = true
 ShowToc = true
 
 [params.homeInfoParams]
@@ -36,6 +37,9 @@ url = 'https://www.youtube.com/@HaydenGray'
 [[params.socialIcons]]
 name = 'email'
 url = 'mailto:hayden.gray104@gmail.com'
+[[params.socialIcons]]
+name = 'rss'
+url = 'index.xml'
 
 [[menu.main]]
 identifier = 'tags'
@@ -52,3 +56,6 @@ weight = 30
 [markup.highlight]
 noClasses = false
 lineNos = true
+
+[outputs]
+home = ['HTML', 'RSS']
