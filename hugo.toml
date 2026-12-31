@@ -1,5 +1,5 @@
 baseURL = 'https://cstring.dev/'
-languageCode = 'en-us'
+locale = 'en-us'
 title = 'cstring.dev'
 theme = 'hugo-PaperMod'
 enableRobotsTXT = true
